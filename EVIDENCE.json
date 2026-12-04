@@ -1,0 +1,20 @@
+{
+ "schema": "cain42.product.evidence.v1",
+ "repository": "cain-service-veritasengine",
+ "component": "veritasengine",
+ "description": "Veritas engine: evidence-backed claim evaluation",
+ "recorded_at": "2026-12-04T12:20:28.055995Z",
+ "command": "python3 -m pytest -q cain-microservices/veritasengine",
+ "exit_code": 0,
+ "python": "3.14.4",
+ "platform": "Linux-7.0.0-43-generic-x86_64-with-glibc2.43",
+ "summary": "============================== 5 passed in 1.71s ===============================",
+ "evidence_sha256": "d92c8004e1bada85a4c50414290d5af28e4115ca207d92a03baf8870cf0244f9",
+ "source_withheld": true,
+ "limits": [
+  "Test transcript, not a production assessment.",
+  "Engine source withheld under the IP rule.",
+  "No external attestation.",
+  "Constructed tests; not customer data."
+ ]
+}
