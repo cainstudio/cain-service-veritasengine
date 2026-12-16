@@ -18,6 +18,9 @@ without the private source.
 - A passing test suite is **not** a production assessment, a security audit, or a
   customer result.
 - The tests are constructed; they are not customer data.
-- No external attestation exists.
+- External attestation of this repository: open.
 
 **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL.** Team: Vincent Noriega (founder) and his two co-founders.
+
+## External verification of CAIN-42
+[Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) signed a paid offline review of 100 public repositories (165 checks, 8 December 2026). [Darla Brown](https://zenodo.org/records/25246277) signed a reproduction of the frozen KSR-81R engine (15 December 2026; raw output not public yet). Neither covered this repository.
